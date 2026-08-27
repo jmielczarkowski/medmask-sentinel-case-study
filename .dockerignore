@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+data
+models
+telemetry/runtime
+frontend/runtime
+node_modules
+*.log

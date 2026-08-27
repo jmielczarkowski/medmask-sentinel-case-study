@@ -1,0 +1,84 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+
+# Private build context and non-redistributable presentation assets
+prompts/
+*.pptx
+
+# Private or regulated data
+private/
+phi/
+data/raw/
+data/downloads/
+data/private/
+data/cache/
+data/generated/
+data/runtime/
+*.db
+*.sqlite
+*.sqlite3
+*.pptx.inspect.ndjson
+frontend/runtime/
+frontend/public/runtime/
+
+# Model weights and large ML artifacts
+models/
+checkpoints/
+artifacts/
+*.ckpt
+*.h5
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Runtime telemetry and generated reports
+telemetry/runtime/
+telemetry/*.jsonl
+reports/generated/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript / web build output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Notebooks and local tools
+.ipynb_checkpoints/
+.cursor/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+tmp/
+temp/

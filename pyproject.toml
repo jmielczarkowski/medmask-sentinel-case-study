@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medmask-sentinel"
+version = "0.1.0"
+description = "Leakage-safe QA prototype for medical segmentation masks"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0,<3",
+  "Pillow>=11,<13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+ml = [
+  "torch>=2.13,<2.14",
+  "torchvision>=0.28,<0.29",
+]
+
+[project.scripts]
+medmask = "medmask.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["medmask*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
